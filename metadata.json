@@ -1,0 +1,6 @@
+{
+  "name": "Employee Advance Tracker",
+  "description": "An intuitive application for employees to request, track, and manage advance payment entries, monthly salary cycles, and digital ledgers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
